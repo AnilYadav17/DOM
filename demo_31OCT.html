@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION FORM</title>
+</head>
+<body>
+
+        <!-- <h1 id="heading">Registration Form</h1>
+        <p id="message">This Paragraph will be removed</p>
+        <button id="removebtn">Remove Paragraph</button> -->
+
+
+        <dv id="parent">
+            <p id="message">This message will be removed</p>
+        </div>
+        <button id="removebtn">Remove Para</button>
+
+        <script>
+            // let message = document.getElementById("message");
+            // document.getElementById("removebtn").addEventListener("click",function(){
+            //     message.remove()
+            // })
+
+            let parent = document.getElementById("parent")
+            let message = document.getElementById("message")
+            document.getElementById("removebtn").addEventListener("click",function(){
+                parent.removeChild(message)
+            })
+        </script>
+</body>
+</html>

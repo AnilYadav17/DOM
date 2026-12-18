@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+
+<body>
+
+    <p> Who is Deepika Padukone</p>
+    <form>
+        <input id="d1" type="radio" name="deepika" value="Actress">
+        <label for="d1">Actress</label>
+        <input id="d2" type="radio" name="deepika" value="Student">
+        <label for="d2">Student</label>
+        <input id="d3" type="radio" name="deepika" value="politician">
+        <label for="d3">Politician</label>
+        <input id="d4" type="radio" name="deepika" value="Singer">
+        <label for="d4">Singer</label>
+    </form>
+    <p> Who is Virat Kohli</p>
+    <form>
+        <input id="v1" type="radio" name="virat" value="Actor">
+        <label for="v1">Actor</label>
+        <input id="v2" type="radio" name="virat" value="Goat">
+        <label for="v2">Goat</label>
+        <input id="v3" type="radio" name="virat" value="Singer">
+        <label for="v3">Singer</label>
+    </form>
+    <button type="submit" onclick="total()">Total</button>
+    <label id="result">Result will be here</label>
+    <script>
+        function total() {
+            alert("calculating result")
+            let sum = 0
+            var ans1 = document.getElementsByName("deepika")
+            for (let i = 0; i < ans1.length; i++) {
+                if (ans1[i].checked && ans1[i].value == "Actress") {
+                    sum = sum + 1
+                }
+            }
+
+
+            var ans2 = document.getElementsByName("virat")
+            for (let i = 0; i < ans2.length; i++) {
+                if (ans2[i].checked && ans2[i].value == "Goat") {
+                    sum = sum + 1
+                }
+            }
+            document.getElementById("result").innerHTML = sum
+        }
+    </script>
+
+</body>
+
+</html>

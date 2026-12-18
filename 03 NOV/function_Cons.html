@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // function Person(id, phone, age) {
+        //     this.personid = id;
+        //     this.personphone = phone;
+        //     this.personage = age;
+        //     this.display = function () {
+        //         return this.personid + " " + this.personphone
+        //     }
+        // }
+
+        // let p1 = new Person(101, 2342345, 10)
+        // console.log(p1)
+        // console.log(p1.display())
+
+
+        class Student {
+
+            constructor(name, address) {
+                this.name = name;
+                this.address = address
+                console.log("Object created successfully")
+            }
+
+            showdetails() {
+                console.log("Name is " + this.name)
+                console.log("Address is " + this.address)
+            }
+        }
+
+        let s1 = new Student("Anil", "Delhi")
+        s1.showdetails()
+
+    </script>
+</body>
+
+</html>

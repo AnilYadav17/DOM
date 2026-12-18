@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .highlight{
+            color: white;
+            background-color: black;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- <div id="content"></div> -->
+
+
+    <!-- <h3>JavaScript</h3>
+    <button id="btn">Add Paragraph</button>
+    <div id="d"></div> -->
+
+    <!-- <ul id="stulist">
+        <li>Anil</li>
+        <li>Kiran</li>
+        <li>Sonia</li>
+    </ul>
+    <button id="btn">Add Student</button>
+    <h3 id="message"></h3> -->
+
+    <ul id= "slist">
+
+    </ul>
+    <script>
+        let heading = document.createElement("h2")
+        // let para = document.createElement("p")
+        // let b = document.createElement("button")
+
+        // heading.innerText = "Welcome to JS"
+        // let d = document.getElementById("content")
+        // d.appendChild(heading)
+
+        // let b = document.getElementById("btn")
+        // let d = document.getElementById("d")
+        // b.addEventListener("click",()=>{
+        //     let p = document.createElement("p")
+        //     p.innerText = "Tis is appended dynamicallyyy"
+        //     d.appendChild(p)
+        // })
+
+
+        // let stulist = document.getElementById("stulist");
+        // let btn = document.getElementById("btn");
+        // let message = document.getElementById("message");
+        // btn.addEventListener("click", () => {
+        //     let li = document.createElement("li")
+        //     li.innerText = prompt("Enter student name")
+        //     stulist.prepend(li)
+        //     message.innerText = "Student added successfully"
+        // })
+
+
+        let students = ["Anil", "Kiran", "Sonia"]
+        let ulist = document.getElementById("slist");
+
+        for(let s of students){
+            let li = document.createElement("li");
+            li.innerText = s;
+            ulist.appendChild(li);
+            li.classList.add("highlight")
+        }
+
+    </script>
+</body>
+
+
+</html>

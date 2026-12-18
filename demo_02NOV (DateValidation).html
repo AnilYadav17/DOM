@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION FORM</title>
+</head>
+<body>
+    <h2>REGISTRATION FORM</h2>
+    <form id="myform">
+        DATE OF BIRTH:<input type="date" id="dob">
+        <span id="error" style="color: red;"></span>
+        <br>
+        <button type="submit">Register</button>
+    </form>
+    <p id="message"></p>
+    <script>
+        let form = document.getElementById("myform")
+        let error = document.getElementById("error")
+        let dob = document.getElementById("dob")
+        let message = document.getElementById("message")
+        
+        function validatedob(){
+            let datevalue = dob.value
+            if(datevalue===""){
+                error.textContent = "Date of birth is required"
+                message.textContent = ""
+                return false
+            }
+            let birthdate = new Date(datevalue)
+            let today = new Date()
+            if(birthdate>today){
+                error.textContent = "Date of birth cannot be in the future"
+                message.textContent = ""
+                return false
+            }
+            error.textContent = ""
+            return True
+        }
+
+
+        form.addEventListener("submit",function(event){
+            let result = validatedob()
+            if(result == false){
+                event.preventDefault()
+            }
+        })
+    </script>
+</body>
+</html>

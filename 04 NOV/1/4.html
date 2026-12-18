@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALLBACK FUNCTIONS</title>
+</head>
+
+<body>
+    <script>
+        console.log("Code Started")
+        function getData(callback) {
+            setTimeout(() => {
+                let data = "Information"
+                console.log("Data fetched after 2 seconds")
+                callback(data);
+            }, 2000);
+
+            function display(result) {
+                console.log(result);
+            }
+            getData(display);
+            console.log("Other operations")
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROMISES</title>
+</head>
+
+<body>
+    <button>Get Data</button>
+
+    <script>
+        console.log("Code Started")
+        // let a = 10
+        // let b = 20
+        // let waitingdata = new Promise((resolve, reject) => {
+        //     setTimeout(() => {
+        //         resolve(20)
+        //     }, 3000);
+        // })
+        // waitingdata.then((data) => {
+        //     b = data
+        //     console.log(a + b)
+        // })
+        // console.log("COmpleted")
+
+
+        let pro = new Promise((resolve, reject) => {
+            //server call and getting the data
+            //taking time
+            setTimeout(() => {
+
+            }, 3000);
+
+
+            let flag = true;
+            if (flag) {
+                resolve()
+            } else {
+                reject()
+            }
+
+        })
+
+        console.log("Fist Code")
+        console.log("second COde")
+
+        pro.then(() => {
+            console.log("Resolved")
+        }).catch(() => {
+            console.log("Rejected")
+        }).finally(() => {
+            console.log("Processing Done")
+        })
+
+        console.log("Code Completed")
+    </script>
+</body>
+
+</html>

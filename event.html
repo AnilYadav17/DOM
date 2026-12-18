@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body onload="pageeloaded()">
+    <!-- <button onclick="alert('Button clicked')">click me</button>
+    <input type="text" onkeyup="console.log('key is pressed')"> -->
+
+    <!-- <button id="b1"> Click Here</button> -->
+
+    <!-- <p id="dt"> Click below to see system date</p>
+    <button ondblclick=display()> Click Here</button> -->
+
+    <!-- <button id="b1">click me</button> -->
+
+    <div id="d1">Hellow world</div>
+
+    <script>
+        // let btn = document.getElementById("b1")
+        // btn.onclick = function () {
+        //     alert("button is clicked")
+        // }
+
+        // function display()
+        // {
+        //     alert("button is clicked")
+        // }
+
+        // function display() {
+        //     document.getElementById("dt").innerHTML = Date()
+        // }
+
+        // function pageeloaded() {
+        //     alert("page is loaded")
+        // }
+
+        // let b1 = document.getElementById("b1")
+        // b1.addEventListener("click", function () {
+        //     alert("button is clicked")
+        //     b1.addEventListener("click", function () {
+        //         alert("button is clicked again")
+        //     })
+        // })
+
+        let d1 = document.getElementById("d1")
+        d1.addEventListener("mouseenter", function () {
+            d1.style.backgroundColor = "red"
+            d1.innerHTML = "Hellow world its entered"
+        })
+        d1.addEventListener("mouseleave", function () {
+            d1.style.backgroundColor = "Yellow"
+            d1.innerHTML = "Hellow world its leaved"
+        })
+        d1.addEventListener("dblclick", function () {
+            d1.style.backgroundColor = "green"
+            d1.innerHTML = "Hellow world its dblclicked"
+        })
+    </script>
+</body>
+
+</html>

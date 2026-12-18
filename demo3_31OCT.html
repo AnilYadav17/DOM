@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION FORM</title>
+</head>
+<body>
+    <h2>REGISTRATION FORM</h2>
+    <form id="myform">
+        Username:<input type="text" id="username"placeholder="Enter Your Username">
+        <span id="error" style="color: red;"></span>
+        <br>
+        <button type="submit">Register</button>
+    </form>
+    <p id="message"></p>
+    <script>
+        let form = document.getElementById("myform")
+        let error = document.getElementById("error")
+        let username = document.getElementById("username")
+        let message = document.getElementById("message")
+
+        form.addEventListener("submit",function(event){
+            event.preventDefault()
+            let name = username.value.trim()
+            if(name===""){
+                error.textContent = "Username is required"
+                message.textContent = ""
+            }
+            else if(name.length<3){
+                error.textContent = "Username must contain at least 3 charaters"
+                message.textContent = ""
+            }
+            else{
+                error.textContent=""
+                message.textContent ="Form Submitted Succesfully"
+            }
+        })
+    </script>
+</body>
+</html>

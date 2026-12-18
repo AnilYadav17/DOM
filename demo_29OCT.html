@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <button id="likebtn">LIKE</button>
+    <span id="demo">0</span> -->
+
+    <!-- <label for="pass">Password</label>
+    <input type="password" id="pass">
+    <input type="button" id="showpass" value="showpass"> -->
+
+    <!-- <H3>LAPTOP</H3>
+    <button id="buy">Buy Laptop</button>
+    <p id="msg"></p> -->
+
+    <!-- <h3 id="name">Anil Yadav</h3> -->
+
+    <!-- <input id="message" placeholder="Enter your message">
+    <button id="send" value="send ">send</button>
+    <p id="out"></p> -->
+
+
+    <!-- <label for="price">Price: </label>
+    <input type="number" id="price" placeholder="Enter Price">
+    <br><br>
+    <label for="quantity">Quantity: </label>
+    <input type="number" id="quantity" placeholder="Enter Quantity" min="1">
+    <h3 id="total"></h3> -->
+
+
+    <!-- <input id="username" placeholder="enter your username"> -->
+
+    <form>
+        <label>Enter Name (Lowercase: )</label>
+        <input type="text" id="fname" placeholder="Enter First Name" onblur="uppercase()">
+        <br><br>
+        <label>Enter Name (Uppercase: )</label>
+        <input type="text" id="lname" placeholder="Enter Last Name" onblur="lowercase()">
+        <br><br>
+
+    </form>
+
+
+
+    <script>
+        // let likes = 0
+        // document.getElementById("likebtn").addEventListener("click", function () {
+        //     likes += 1
+        //     document.getElementById("demo").textContent = likes
+        // })
+
+
+        // let password = document.getElementById('pass')
+        // let btn = document.getElementById('showpass')
+        // btn.addEventListener("click", function () {
+        //     if (password.type == "password") {
+        //         password.type = "text"
+        //         btn.value = "hide pass"
+        //     }
+        //     else {
+        //         password.type = "password"
+        //         btn.value = "show pass"
+        //     }
+        // })
+
+
+        // document.getElementById("buy").addEventListener("click", function () {
+        //     document.getElementById("msg").textContent = "you have bought the laptop"
+        // })
+
+
+        //     let name = document.getElementById("name")
+        //     name.addEventListener("dblclick", function () {
+        //         let newname = prompt("enter new name")
+        //         if (newname !== null && newname.trim() !== "") {
+        //             name.textContent = newname.trim()
+        //         }
+        //     })
+
+        // let message = document.getElementById("message")
+        // function sendmsg() {
+        //     if (message.value.trim() !== "") {
+        //         document.getElementById("out").textContent = "Sent " + message.value;
+        //         message.value = ""
+
+        //     }
+        // }
+        // document.getElementById("send").addEventListener("click", sendmsg)
+        // message.addEventListener("keypress", function (event) {
+        //     if (event.key === "Enter") {
+        //         sendmsg()
+        //     }
+        // })
+
+        // function calculate() {
+        //     let price = document.getElementById("price").value
+        //     let quantity = document.getElementById("quantity").value
+        //     let total = document.getElementById("total")
+        //     total.textContent = "Total " + (Number(price) * Number(quantity))
+        // }
+        // document.getElementById("price").addEventListener("input", calculate)
+        // document.getElementById("quantity").addEventListener("input", calculate)
+
+        // let username = document.getElementById("username")
+        // username.addEventListener("focus", function () {
+        //     username.style.backgroundColor = "skyblue"
+        //     username.style.color = "white"
+        //     username.style.fontSize = "20px"
+        // })
+
+        function uppercase() {
+            let fname = document.getElementById("fname")
+            fname.value = fname.value.toUpperCase()
+        }
+        function lowercase() {
+            let lname = document.getElementById("lname")
+            lname.value = lname.value.toLowerCase()
+        }
+
+
+    </script>
+</body>
+
+</html>

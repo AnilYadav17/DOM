@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <button onclick="showevent(event)">Click Here</button> -->
+
+    <div id="box">
+        <input id="name" placeholder="Enter your name">
+        <button id="btn">Click Me</button>
+
+    </div>
+    <script>
+        // function showevent(e) {
+        //     alert("This event has been called...");
+        //     console.log(e);
+        //     e.target.style.color = "red";
+        // }
+
+        let b = document.getElementById("box")
+        let btn = document.getElementById("btn")
+        let name = document.getElementById("name")
+
+        b.addEventListener("click", function (e) {
+            console.log("Type is", e.type)
+            console.log("Target is", e.target)
+            console.log("Current target is", e.currentTarget)
+        })
+
+        name.addEventListener("keydown", function (e) {
+            console.log("Key is down", e.key)
+            console.log("Code is", e.code)
+            console.log("Key")
+        })
+    </script>
+</body>
+
+</html>

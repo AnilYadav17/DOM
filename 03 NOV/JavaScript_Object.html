@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAVA SCRIPT OBJECT</title>
+</head>
+
+<body>
+    <script>
+        let obj = {
+            name: "Anil",
+            address: "Dewas",
+            display: function () {
+                console.log("This is display function")
+                console.log("Name inside display", this.name)
+                console.log("Address inside display", this.address)
+            }
+        }
+        console.log(obj)
+        console.log(obj.name)
+        console.log(obj.address)
+        obj.display()
+
+
+        // for (let x in obj){
+        //     console.log(x+" "+obj[x] )
+        // }
+
+
+        obj["emai"] = "ay@gmail.com"
+        console.log(obj)
+
+        delete obj["address"]
+        console.log(obj)
+    </script>
+</body>
+
+</html>

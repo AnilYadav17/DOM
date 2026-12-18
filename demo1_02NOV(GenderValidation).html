@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION FORM</title>
+</head>
+<body>
+    <form id="myform" style="text-align: center;" action="PRACT/demo1.html">
+        <h2>REGISTRATION FORM</h2>
+        GENDER:
+        <input type="radio"  name="gender" value="MALE">MALE
+        <input type="radio"  name="gender" value="FEMALE">FEMALE
+        <span id="error" style="color: red;"></span>
+        <br><br>
+        <button type="submit">Register</button>
+    </form>
+    <p id="message"></p>
+    <script>
+        let form = document.getElementById("myform")
+        let error = document.getElementById("error")
+        let gender = document.getElementsByName("gender")
+        
+        function validategender(){
+            let selected = false
+            for(let i = 0; i < gender.length; i++){
+                if(gender[i].checked){
+                    selected = true
+                    break
+                }
+            }
+            if(selected == false){
+                error.textContent = "Gender is required"
+                return false
+            }
+            else {
+                error.textContent = ""
+                return true
+            }
+        }
+
+
+        form.addEventListener("submit",function(event){
+            let result = validategender()
+            if(result == false){
+                event.preventDefault()
+            }
+        })
+    </script>
+</body>
+</html>
+
+

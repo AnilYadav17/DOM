@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let myarray = [10, 20, 30, 40, 50]
+        // let x = myarray[0]
+        // let y = myarray[1]
+
+        // console.log(x + " " + y)
+
+        let [x, y] = myarray
+        console.log(x)
+        console.log(y)
+
+        let [a, , c] = myarray
+        console.log(a)
+        console.log(c)
+
+        let [d, e, ...arr] = myarray
+        console.log(d)
+        console.log(e)
+        console.log(arr)
+        // Array distructuring is used to extract values from an array and assign them to variables
+
+
+        let obj = {
+            name: "Anil",
+            age: 20,
+            city: "Delhi"
+        }
+
+        let { name, age } = obj
+        console.log(name)
+        console.log(age)
+    </script>
+</body>
+
+</html>

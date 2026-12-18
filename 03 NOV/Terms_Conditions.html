@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Registration Form</h2>
+    <form action="PRACT/demo1.html" id="myform">
+        <input type="checkbox" id="terms" value="accepted"> I accepted Terms & Condition
+
+        <span id="error"></span>
+        <br>
+        <br>
+        <button type="submit">submit</button>
+    </form>
+
+
+    <script>
+        let form = document.getElementById('myform')
+        let error = document.getElementById('error')
+        let terms = document.getElementById('terms'
+
+        )
+
+        function validateterms() {
+
+            if (terms.checked === false) {
+                error.textContent = 'plz select check the term and condition'
+                return false
+            }
+            else {
+                error.textContent = ''
+                return true
+            }
+        }
+
+        form.addEventListener('submit', function (event) {
+            let result = validateterms()
+            if (result == false) {
+                event.preventDefault()
+            }
+        })
+    </script>
+
+</body>
+
+</html>

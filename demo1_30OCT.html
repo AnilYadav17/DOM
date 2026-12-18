@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <h2 id="heading">Welcome to JS</h2>
+    <button id="btn">change text</button> -->
+
+
+    <h2 id="heading">JavaScript Dom</h2>
+    <!-- <button id="b1">Add Class</button>
+    <button id="b2">Remove Class</button> -->
+    <button id="b1">toggle Class</button>
+
+    <style>
+        .highlight {
+            color: white;
+            background-color: black;
+            padding: 10px;
+        }
+    </style>
+
+    <script>
+        // let ele = document.getElementById("heading");
+        // let btn = document.getElementById("btn");
+        // btn.addEventListener("click", function () {
+        //     ele.style.color = "blue";
+        //     ele.style.backgroundColor = "yellow";
+        //     ele.style.fontSize = "20px";
+        //     ele.style.border = "2px solid black";
+        //     ele.style.padding = "10px";
+        // })
+
+        let h = document.getElementById("heading");
+        // document.getElementById("b1").addEventListener("click", function () {
+        //     h.classList.add("highlight");
+        // })
+        // document.getElementById("b2").addEventListener("click", function () {
+        //     h.classList.remove("highlight");
+        // })
+
+        document.getElementById("b2").addEventListener("click", function () {
+            h.classList.toggle("highlight");
+        })
+    </script>
+</body>
+
+</html>

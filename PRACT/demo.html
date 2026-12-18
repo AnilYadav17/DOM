@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM PRACTICE</title>
+
+</head>
+
+<body>
+    <h2 id="main">Students Detail</h2>
+    <p class="info">JavaScript Batch</p>
+    <p class="info">Hii my name is anil</p>
+    <div id="container">
+        <p>First Paragraph</p>
+        <p>Second Paragraph</p>
+    </div>
+    <h2 class="course">Python</h2>
+    <h2 class="course">Java</h2>
+    <h2 class="course">JavaScript</h2>
+
+    <script>
+        // let c = document.querySelector("#container")
+        // let p = container.querySelector("p")
+        // console.log(p.textContent)
+
+
+        let clist = document.querySelectorAll(".course")
+        console.log(clist)
+        // console.log(clist[0].textContent)
+        // console.log(clist[1].textContent)
+        // console.log(clist[2].textContent)
+        // for (let i = 0; i < clist.length; i++) {
+        //     console.log(clist[i].textContent)
+        // }
+        for (e of clist) {
+            console.log(e.textContent)
+            e.style.color = 'blue'
+            e.style.fontSize = "20px"
+            e.style.backgroundColor = "yellow"
+        }
+
+
+
+    </script>
+</body>
+
+</html>

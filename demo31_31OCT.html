@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION FORM</title>
+</head>
+<body>
+    
+    <form id="myform" style="text-align: center;" action="PRACT/demo1.html">
+        <h2>LOGIN FORM</h2>
+        Username:<input type="text" id="username"placeholder="Enter Your Username">
+        <span id="error" style="color: red;"></span>
+        <br>
+        <br>
+        Password:<input type="password" id="password"placeholder="Enter Your Password">
+        <span id="passworderror" style="color: red;"></span>
+        <br>
+        <br>
+        Re-enter Password:<input type="password" id="repassword"placeholder="Enter Your Confirm Password">
+        <span id="repassworderror" style="color: red;"></span>
+        <br>
+        <br>
+        <button type="submit">Register</button>
+    </form>
+    <p id="message"></p>
+    <script>
+        let form = document.getElementById("myform")
+        let error = document.getElementById("error")
+        let username = document.getElementById("username")
+        let message = document.getElementById("message")
+        let password = document.getElementById("password")
+        let passworderror = document.getElementById("passworderror")
+        let repassword = document.getElementById("repassword")
+        let repassworderror = document.getElementById("repassworderror")
+
+        function validateusername(){
+            let name = username.value.trim()
+            if(name===""){
+                error.textContent = "Username is required"
+                message.textContent = ""
+                return false
+            }
+            else if(name.length<3){
+                error.textContent = "Username must contain at least 3 charaters"
+                message.textContent = ""
+                return false
+            }
+            else{
+                error.textContent=""
+                return true
+            }
+        }
+
+
+        function validatepassword(){
+            let pass = password.value.trim()
+            let hassuppercase = false
+            let haslowercase = false 
+            let hasdigit = false
+            let special = false 
+            if (pass.length<8){
+                passworderror.textContent = "Password must contain atleast 8 characters"
+                return false
+            }
+            if (pass.length>15){
+                passworderror.textContent = "Password must not contain more than 15 characters"
+                return false
+            }
+            for (let i=0;i<pass.length;i++){
+                let ch = pass[i]
+                if (ch>='A' && ch<='Z'){
+                    hassuppercase=true
+                }
+                if (ch>='a' && ch<='z'){
+                    haslowercase=true
+                }
+                if (ch>='0' && ch<='9'){
+                    hasdigit=true
+                }
+                if (ch>='!' && ch<='@'){
+                    special=true
+                }
+            }
+            if (!hassuppercase){
+                passworderror.textContent = "Password must contain atleast one uppercase letter"
+                return false
+            }
+            if (!haslowercase){
+                passworderror.textContent = "Password must contain atleast one lowercase letter"
+                return false
+            }
+            if (!hasdigit){
+                passworderror.textContent = "Password must contain atleast one digit"
+                return false
+            }
+            if (!special){
+                passworderror.textContent = "Password must contain atleast one special character"
+                return false
+            }
+            passworderror.textContent = ""
+            return true
+        }
+
+
+        function validaterepassword(){
+            let repass = repassword.value
+            let pass = password.value
+            if (repass === ""){
+                repassworderror.textContent = "Re-enter password is required"
+                return false
+            }
+            if (repass !== pass){
+                repassworderror.textContent = "Password does not match"
+                return false
+            }
+            repassworderror.textContent = ""
+            return true
+        }
+            
+
+        username.addEventListener("input",function(event){
+            validateusername()
+        })
+        password.addEventListener("input",function(event){
+            validatepassword()
+        })
+        repassword.addEventListener("input",function(event){
+            validaterepassword()
+        })
+        
+
+
+
+        form.addEventListener("submit",function(event){
+            let isvalid = validateusername() && validatepassword() && validaterepassword()
+            if(isvalid){
+                message.textContent = "Form Submitted Succesfully"
+            }
+            else{
+                event.preventDefault()
+                message.textContent = "Form Submission Failed"
+            }
+        })
+
+        
+
+        
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION FORM</title>
+</head>
+<body>
+    
+    <form id="myform" style="text-align: center;" action="PRACT/demo1.html">
+        <h2>LOGIN FORM</h2>
+        Username:<input type="text" id="username"placeholder="Enter Your Username">
+        <span id="error" style="color: red;"></span>
+        <br>
+        <br>
+        Password:<input type="password" id="password"placeholder="Enter Your Password">
+        <span id="passworderror" style="color: red;"></span>
+        <br>
+        <br>
+        Re-enter Password:<input type="password" id="repassword"placeholder="Enter Your Confirm Password">
+        <span id="repassworderror" style="color: red;"></span>
+        <br>
+        <br>
+        <button type="submit">Register</button>
+    </form>
+    <p id="message"></p>
+    <script>
+        let form = document.getElementById("myform")
+        let error = document.getElementById("error")
+        let username = document.getElementById("username")
+        let message = document.getElementById("message")
+        let password = document.getElementById("password")
+        let passworderror = document.getElementById("passworderror")
+        let repassword = document.getElementById("repassword")
+        let repassworderror = document.getElementById("repassworderror")
+
+        function validateusername(){
+            let name = username.value.trim()
+            if(name===""){
+                error.textContent = "Username is required"
+                message.textContent = ""
+                return false
+            }
+            else if(name.length<3){
+                error.textContent = "Username must contain at least 3 charaters"
+                message.textContent = ""
+                return false
+            }
+            else{
+                error.textContent=""
+                return true
+            }
+        }
+
+
+        function validatepassword(){
+            let pass = password.value.trim()
+            let hassuppercase = false
+            let haslowercase = false 
+            let hasdigit = false
+            let special = false 
+            if (pass.length<8){
+                passworderror.textContent = "Password must contain atleast 8 characters"
+                return false
+            }
+            if (pass.length>15){
+                passworderror.textContent = "Password must not contain more than 15 characters"
+                return false
+            }
+            for (let i=0;i<pass.length;i++){
+                let ch = pass[i]
+                if (ch>='A' && ch<='Z'){
+                    hassuppercase=true
+                }
+                if (ch>='a' && ch<='z'){
+                    haslowercase=true
+                }
+                if (ch>='0' && ch<='9'){
+                    hasdigit=true
+                }
+                if (ch>='!' && ch<='@'){
+                    special=true
+                }
+            }
+            if (!hassuppercase){
+                passworderror.textContent = "Password must contain atleast one uppercase letter"
+                return false
+            }
+            if (!haslowercase){
+                passworderror.textContent = "Password must contain atleast one lowercase letter"
+                return false
+            }
+            if (!hasdigit){
+                passworderror.textContent = "Password must contain atleast one digit"
+                return false
+            }
+            if (!special){
+                passworderror.textContent = "Password must contain atleast one special character"
+                return false
+            }
+            passworderror.textContent = ""
+            return true
+        }
+
+
+        function validaterepassword(){
+            let repass = repassword.value
+            let pass = password.value
+            if (repass === ""){
+                repassworderror.textContent = "Re-enter password is required"
+                return false
+            }
+            if (repass !== pass){
+                repassworderror.textContent = "Password does not match"
+                return false
+            }
+            repassworderror.textContent = ""
+            return true
+        }
+            
+
+        username.addEventListener("input",function(event){
+            validateusername()
+        })
+        password.addEventListener("input",function(event){
+            validatepassword()
+        })
+        repassword.addEventListener("input",function(event){
+            validaterepassword()
+        })
+        
+
+
+
+        form.addEventListener("submit",function(event){
+            let isvalid = validateusername() && validatepassword() && validaterepassword()
+            if(isvalid){
+                message.textContent = "Form Submitted Succesfully"
+            }
+            else{
+                event.preventDefault()
+                message.textContent = "Form Submission Failed"
+            }
+        })
+
+        
+
+        
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION FORM</title>
+</head>
+<body>
+    
+    <form id="myform" style="text-align: center;" action="PRACT/demo1.html">
+        <h2>LOGIN FORM</h2>
+        Username:<input type="text" id="username"placeholder="Enter Your Username">
+        <span id="error" style="color: red;"></span>
+        <br>
+        <br>
+        Password:<input type="password" id="password"placeholder="Enter Your Password">
+        <span id="passworderror" style="color: red;"></span>
+        <br>
+        <br>
+        Re-enter Password:<input type="password" id="repassword"placeholder="Enter Your Confirm Password">
+        <span id="repassworderror" style="color: red;"></span>
+        <br>
+        <br>
+        <button type="submit">Register</button>
+    </form>
+    <p id="message"></p>
+    <script>
+        let form = document.getElementById("myform")
+        let error = document.getElementById("error")
+        let username = document.getElementById("username")
+        let message = document.getElementById("message")
+        let password = document.getElementById("password")
+        let passworderror = document.getElementById("passworderror")
+        let repassword = document.getElementById("repassword")
+        let repassworderror = document.getElementById("repassworderror")
+
+        function validateusername(){
+            let name = username.value.trim()
+            if(name===""){
+                error.textContent = "Username is required"
+                message.textContent = ""
+                return false
+            }
+            else if(name.length<3){
+                error.textContent = "Username must contain at least 3 charaters"
+                message.textContent = ""
+                return false
+            }
+            else{
+                error.textContent=""
+                return true
+            }
+        }
+
+
+        function validatepassword(){
+            let pass = password.value.trim()
+            let hassuppercase = false
+            let haslowercase = false 
+            let hasdigit = false
+            let special = false 
+            if (pass.length<8){
+                passworderror.textContent = "Password must contain atleast 8 characters"
+                return false
+            }
+            if (pass.length>15){
+                passworderror.textContent = "Password must not contain more than 15 characters"
+                return false
+            }
+            for (let i=0;i<pass.length;i++){
+                let ch = pass[i]
+                if (ch>='A' && ch<='Z'){
+                    hassuppercase=true
+                }
+                if (ch>='a' && ch<='z'){
+                    haslowercase=true
+                }
+                if (ch>='0' && ch<='9'){
+                    hasdigit=true
+                }
+                if (ch>='!' && ch<='@'){
+                    special=true
+                }
+            }
+            if (!hassuppercase){
+                passworderror.textContent = "Password must contain atleast one uppercase letter"
+                return false
+            }
+            if (!haslowercase){
+                passworderror.textContent = "Password must contain atleast one lowercase letter"
+                return false
+            }
+            if (!hasdigit){
+                passworderror.textContent = "Password must contain atleast one digit"
+                return false
+            }
+            if (!special){
+                passworderror.textContent = "Password must contain atleast one special character"
+                return false
+            }
+            passworderror.textContent = ""
+            return true
+        }
+
+
+        function validaterepassword(){
+            let repass = repassword.value
+            let pass = password.value
+            if (repass === ""){
+                repassworderror.textContent = "Re-enter password is required"
+                return false
+            }
+            if (repass !== pass){
+                repassworderror.textContent = "Password does not match"
+                return false
+            }
+            repassworderror.textContent = ""
+            return true
+        }
+            
+
+        username.addEventListener("input",function(event){
+            validateusername()
+        })
+        password.addEventListener("input",function(event){
+            validatepassword()
+        })
+        repassword.addEventListener("input",function(event){
+            validaterepassword()
+        })
+        
+
+
+
+        form.addEventListener("submit",function(event){
+            let isvalid = validateusername() && validatepassword() && validaterepassword()
+            if(isvalid){
+                message.textContent = "Form Submitted Succesfully"
+            }
+            else{
+                event.preventDefault()
+                message.textContent = "Form Submission Failed"
+            }
+        })
+
+        
+
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>City Selection Form</h2>
+    <form id="myform">
+        SELECT CITY:
+        <select id="city" name="city">
+            <option value="">Select City</option>
+            <option value="Indore">Indore</option>
+            <option value="Bhopal">Bhopal</option>
+            <option value="Pune">Pune</option>
+        </select>
+        <br>
+        <span id="error" style="color: red;"></span>
+        <br><br>
+        <button type="submit" >Submit</button>
+    </form>
+
+
+    <script>
+        let form  = document.getElementById("myform")
+        let error = document.getElementById("error")
+        let city = document.getElementById("city")
+
+        function validatecity(){
+            let cityvalue  = city.ariaValueMax
+            if (cityvalue === ""){
+                error.textContent = "please select city"
+                return false
+            }
+            else{
+                error.textContent = ""
+                return True
+            }
+        }
+
+        form.addEventListener("submit",function(event){
+            let result = validatecity()
+            if (result == false){
+                event.preventDefault()
+            }
+        })
+
+    </script>
+</body>
+</html>
